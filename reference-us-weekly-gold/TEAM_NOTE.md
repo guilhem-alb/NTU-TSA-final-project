@@ -9,13 +9,13 @@
 ## 1. How this draft came about
 
 1. A teammate proposed the Kaggle dataset [Gold Forecasting](https://www.kaggle.com/datasets/somyaagarwal69/gold-forecasting) (`somyaagarwal69/gold-forecasting`, file `GoldUP.csv`). The `scripts/import_dataset.py` script on `main` downloads it.
-2. I thought this dataset was a poor fit for our course project (see Section 2). So I asked an AI assistant (ChatGPT) to build a comparable gold dataset and run a first full analysis on it.
+2. That dataset is centred on the Indian market (rupee gold prices, Sensex, USD/INR). So I asked an AI assistant (ChatGPT) to collect a comparable **U.S.-focused** gold dataset and run a first full analysis on it (see Section 2).
 3. The AI assembled a U.S. weekly panel from public sources, then wrote the code, reports and a draft presentation plan in this folder.
 4. I checked the package: the full pipeline reruns from the data snapshot, all built-in checks pass, and the reproduced scorecard matches the saved results.
 
 **What this means:** this is a quick AI-assisted exploration. None of us has deeply reviewed the methods or the interpretations yet. Please read it critically. The professor wants our own critical commentary, so we should not present the AI's wording as our own conclusions without checking it.
 
-## 2. Why not the Kaggle dataset?
+## 2. Why a U.S.-focused dataset?
 
 | Issue | Kaggle `GoldUP.csv` | This draft |
 |---|---|---|
