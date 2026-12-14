@@ -6,6 +6,7 @@ Consolidated all-English Time Series Analytics project. The release was rebuilt 
 
 | Start here | Use it for |
 |---|---|
+| [notebooks/gold_weekly_tsa.ipynb](notebooks/gold_weekly_tsa.ipynb) | Step-by-step notebook of the core analysis (data, ARIMA, co-movement, VAR) with outputs |
 | [REPORT.md](REPORT.md) | The complete analysis, in the order used for the talk |
 | [PRESENTATION_PLAN.md](PRESENTATION_PLAN.md) | Four parts for team members to claim and develop, for the 18-minute slot |
 | [ANALYSIS_COVERAGE.md](ANALYSIS_COVERAGE.md) | Which data and dates each experiment uses; which models were rerun |

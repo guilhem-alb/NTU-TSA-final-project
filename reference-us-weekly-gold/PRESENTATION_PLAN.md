@@ -30,7 +30,7 @@ Write your name in the Owner column when you claim a part.
 **Covers requirement 1 (preprocessing) and sets up the objective.**
 
 - **Already done:** dataset switch rationale; weekly alignment of eight series; log returns; ADF/KPSS tests; ACF/PACF/EACF; ARIMA/SARIMA selection. The no-drift random walk (forecast: next week's return = 0) is chosen as the benchmark.
-- **Key files:** [REPORT.md §1–2](REPORT.md), [DATASET_CHOICE_AND_LIMITS.md](DATASET_CHOICE_AND_LIMITS.md), [data/README.md](data/README.md), `src/diagnostics.py`, `results/weekly_diagnostics.png`, `results/weekly_all_acf.png`
+- **Key files:** [notebook §1–3](notebooks/gold_weekly_tsa.ipynb), [REPORT.md §1–2](REPORT.md), [DATASET_CHOICE_AND_LIMITS.md](DATASET_CHOICE_AND_LIMITS.md), [data/README.md](data/README.md), `src/diagnostics.py`, `results/weekly_diagnostics.png`, `results/weekly_all_acf.png`
 - **Ideas to go deeper:**
   - Test for structural breaks (e.g., Chow or Bai–Perron), rather than assuming the 2018/2019 split.
   - Show volatility clustering more clearly (squared returns, a GARCH fit; see [APPENDIX.md](APPENDIX.md)) and discuss what it means for the forecast intervals.
@@ -42,7 +42,7 @@ Write your name in the Owner column when you claim a part.
 **Covers the descriptive multivariate analysis, and is currently our best candidate for a non-trivial insight.**
 
 - **Already done:** same-week and one-week-lead correlations for all series. The gold–S&P 500 sign switch (−0.13 → +0.23) mostly disappears after controlling for the dollar and real yields. GDX's lead weakens over time. Oil innovation correlations are also computed.
-- **Key files:** [REPORT.md §4](REPORT.md), `src/relationships.py`, `src/oil_tsa.py`, `results/weekly_cross_relationships.png`, `results/gold_equity_sensitivity.csv`
+- **Key files:** [notebook §4](notebooks/gold_weekly_tsa.ipynb), [REPORT.md §4](REPORT.md), `src/relationships.py`, `src/oil_tsa.py`, `results/weekly_cross_relationships.png`, `results/gold_equity_sensitivity.csv`
 - **Ideas to go deeper:**
   - Explain *when* the gold–equity relationship changed: rolling-window or event-based analysis (2020 COVID shock, 2022 rate hikes).
   - Try a time-varying model (rolling VAR, or a DCC-GARCH correlation) instead of a two-period split.
@@ -54,7 +54,7 @@ Write your name in the Owner column when you claim a part.
 **Covers requirement 2 (which multivariate methods, and why).**
 
 - **Already done:** CCM/ECCM order screening; VAR and restricted VARIMA order selection; oil-added models; macro/Bitcoin extension. None of them beats the zero-return benchmark on 365 test weeks.
-- **Key files:** [REPORT.md §3](REPORT.md), [MACRO_AND_BITCOIN.md](MACRO_AND_BITCOIN.md), `src/orders.py`, `src/oil_tsa.py`, `src/macro_btc_tsa.py`, `results/eccm_screen.png`, `results/release_scorecard.csv`
+- **Key files:** [notebook §5](notebooks/gold_weekly_tsa.ipynb), [REPORT.md §3](REPORT.md), [MACRO_AND_BITCOIN.md](MACRO_AND_BITCOIN.md), `src/orders.py`, `src/oil_tsa.py`, `src/macro_btc_tsa.py`, `results/eccm_screen.png`, `results/release_scorecard.csv`
 - **Ideas to go deeper:**
   - Add formal forecast comparison tests (Diebold–Mariano) next to the block-bootstrap intervals.
   - Compare against standard R tools (e.g., the `MTS` package) to cross-check our Python VARMA results.

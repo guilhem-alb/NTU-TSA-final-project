@@ -57,6 +57,8 @@ pip install -r requirements.txt
 python run.py        # about 2 minutes; rebuilds all results and runs the checks
 ```
 
+For a guided walkthrough, open [`notebooks/gold_weekly_tsa.ipynb`](notebooks/gold_weekly_tsa.ipynb) in Jupyter or VS Code. It already contains its outputs, so you can also just read it on GitHub without running anything.
+
 You can also rebuild the data with `python src/fetch_data.py`, `python src/build_oil_input.py` and `python src/build_macro_input.py`. Freshly downloaded data may differ slightly from the snapshot.
 
 ## 6. Where to read
@@ -64,6 +66,7 @@ You can also rebuild the data with `python src/fetch_data.py`, `python src/build
 | File | Read it for |
 |---|---|
 | This note | Context and status |
+| [`notebooks/gold_weekly_tsa.ipynb`](notebooks/gold_weekly_tsa.ipynb) | The core analysis as a notebook: data, ARIMA, co-movement, VAR |
 | [`PRESENTATION_PLAN.md`](PRESENTATION_PLAN.md) | The four parts to claim, with ideas for going deeper |
 | [`REPORT.md`](REPORT.md) | The full analysis (Sections 1–4 map to the presentation parts) |
 | [`DATASET_CHOICE_AND_LIMITS.md`](DATASET_CHOICE_AND_LIMITS.md) | A more detailed Kaggle comparison and the limits of the claims |
