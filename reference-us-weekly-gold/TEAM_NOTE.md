@@ -1,47 +1,77 @@
-# Note to the Team: U.S. Weekly Gold Panel (Reference Only)
+# Note to the Team
 
-Hi all,
+**TL;DR**
+- This folder holds an AI-generated first draft of the project. Treat it as a starting point, not a final result.
+- It uses a U.S. weekly gold panel instead of the Indian Kaggle dataset (reasons in Section 2).
+- The pipeline runs and the numbers check out, but **we do not have a strong, non-trivial insight yet.**
+- Proposal: each of us claims one part of the [presentation plan](PRESENTATION_PLAN.md) and develops it further.
 
-This folder contains an alternative version of our project that I put together with help from an AI assistant. **It is a reference, not a decision.** We do not have to build the final project on it. Use whatever helps: the data pipeline, the model checks, or the slide structure. We can also drop it.
+## 1. How this draft came about
 
-## 1. Why I did not stay with the Indian Kaggle dataset
+1. A teammate proposed the Kaggle dataset [Gold Forecasting](https://www.kaggle.com/datasets/somyaagarwal69/gold-forecasting) (`somyaagarwal69/gold-forecasting`, file `GoldUP.csv`). The `scripts/import_dataset.py` script on `main` downloads it.
+2. I thought this dataset was a poor fit for our course project (see Section 2). So I asked an AI assistant (ChatGPT) to build a comparable gold dataset and run a first full analysis on it.
+3. The AI assembled a U.S. weekly panel from public sources, then wrote the code, reports and a draft presentation plan in this folder.
+4. I checked the package: the full pipeline reruns from the data snapshot, all built-in checks pass, and the reproduced scorecard matches the saved results.
 
-The dataset proposed earlier is [Gold Forecasting (Kaggle, `somyaagarwal69/gold-forecasting`)](https://www.kaggle.com/datasets/somyaagarwal69/gold-forecasting), downloaded as `GoldUP.csv`. This is the dataset that `scripts/import_dataset.py` in this repo downloads. I see four problems with it for a time series course project:
+**What this means:** this is a quick AI-assisted exploration. None of us has deeply reviewed the methods or the interpretations yet. Please read it critically. The professor wants our own critical commentary, so we should not present the AI's wording as our own conclusions without checking it.
 
-1. **It is monthly and short.** It has 239 monthly observations (Oct 2000 – Aug 2020). That leaves few points for training and testing a multivariate model, and we cannot study short-term (week-to-week) dynamics.
-2. **The gold price is an Indian rupee price.** The gold column matches the RBI Mumbai gold price (INR per 10 g) in the months we checked. A rupee price mixes two things: the world gold price and the USD/INR exchange rate. So any "relationship" we find with `USD_INR` partly comes from how the price is defined, not from market behavior.
-3. **Some columns are hard to interpret.** For example, `Crude_Oil` looks like an international oil benchmark converted to rupees, not a separate Indian series. Monthly `CPI` and interest rates also have unclear release timing. We cannot tell when each value was actually known, which matters for honest forecasting.
-4. **The Indian setting changes the question.** With this data, the natural project is about Indian local prices and currency translation, not about gold as a global market. A U.S. dollar setting is easier to explain and has more well-known related markets (miners, silver, equities, the dollar, real rates, oil).
+## 2. Why not the Indian Kaggle dataset?
 
-## 2. What the new dataset is
+| Issue | Kaggle `GoldUP.csv` | This draft |
+|---|---|---|
+| Frequency and size | Monthly, 239 observations (Oct 2000 – Aug 2020) | Weekly, 730 observations (2012–2025): 365 weeks to fit, 365 to test |
+| Gold price | Indian rupee price (matches the RBI Mumbai series) | GLD return in U.S. dollars |
+| Interpretation | The rupee price mixes the world gold price with the USD/INR exchange rate, so a link with `USD_INR` partly comes from how the price is defined | Gold is quoted in dollars, so we can test the dollar index as a separate variable |
+| Timing | Monthly CPI and rates have no release dates, so we cannot tell when each value was known | Each week records its observation dates; CPI is aligned to BLS release dates |
+| Natural question | Indian local prices and currency translation | Gold as a global market: co-movement with miners, silver, equities, the dollar, real rates and oil |
 
-This is **not** a Kaggle dataset. It is a weekly panel built from public provider data (Yahoo Finance, U.S. Treasury, BLS, Cboe):
+The Kaggle data could still support an India-focused project. The switch is a change of research question, not proof that one dataset is "better".
+
+## 3. What is in the new dataset
+
+This dataset is **not** from Kaggle. The AI built it from Yahoo Finance, the U.S. Treasury, BLS and Cboe data:
 
 - **Target:** weekly log return of GLD (SPDR Gold Shares), a proxy for the dollar gold price.
-- **Other series:** GDX (gold miners), SLV (silver), S&P 500, U.S. Dollar Index (DXY), 10-year real yield (TIPS), WTI and Brent oil. A shorter extension also adds CPI (aligned to release dates), a yield-curve spread, VIX and Bitcoin.
-- **Sample:** 730 weeks, 2012–2025. We fit on 2012–2018 and test on 2019–2025 (365 weeks each).
+- **Core series:** GDX (gold miners), SLV (silver), S&P 500, U.S. Dollar Index (DXY), 10-year real yield (TIPS), WTI and Brent oil.
+- **Extension (2015–2025):** release-aligned CPI, 10y–2y yield spread, VIX, Bitcoin.
 
-For details, see [`data/README.md`](data/README.md) and [`DATASET_CHOICE_AND_LIMITS.md`](DATASET_CHOICE_AND_LIMITS.md).
+Full definitions: [`data/README.md`](data/README.md).
 
-> **Data files are not in this repo.** The repo ignores `data/`, and the provider data should not be redistributed publicly. To run the code, either ask me for the private ZIP with the data snapshots, or run `python src/fetch_data.py`, `python src/build_oil_input.py` and `python src/build_macro_input.py` first. Freshly downloaded data may differ slightly from my snapshot. Then run `python run.py`.
+## 4. Honest status: no strong insight yet
 
-## 3. Honest status: no strong insight yet
-
-So far, **this dataset has not given us a clear non-obvious insight.** The professor asked us to emphasize non-trivial insights, so we should keep this in mind. What we have:
-
-- **Mostly expected co-movement.** Gold moves with miners and silver, and against the dollar and real yields, within the same week. This is well known.
-- **One interesting but fragile result.** The same-week gold–S&P 500 correlation changes from about −0.13 (2012–2018) to +0.23 (2019–2025). After controlling for the dollar and real yields, most of this change disappears and is no longer statistically clear.
-- **No useful forecasting gain.** Adding oil, macro or Bitcoin to VAR/VARIMA models does not beat a simple "next week's return = 0" forecast at the one-week horizon. RNN/LSTM look slightly better at 13 weeks, but the difference is uncertain, and the RNN performs almost the same as its own constant output.
-
-In short, the main message so far is "co-movement does not mean forecasting power." That is a reasonable methodological point, but it is not a strong discovery. If someone has an idea for a sharper question (with this panel, the Kaggle data, or a course dataset), I am happy to switch.
-
-## 4. Where to start reading
-
-| File | What it is |
+| Finding | Why it is not enough yet |
 |---|---|
-| [`REPORT.md`](REPORT.md) | Full analysis |
-| [`PRESENTATION_PLAN.md`](PRESENTATION_PLAN.md) | Draft slide and speaker plan (written for 3 speakers; adjust to our team) |
-| [`DATASET_CHOICE_AND_LIMITS.md`](DATASET_CHOICE_AND_LIMITS.md) | Kaggle vs. new panel, and what we can and cannot claim |
-| [`results/release_scorecard.csv`](results/release_scorecard.csv) | All forecast error numbers in one table |
+| Gold moves with miners and silver, and against the dollar and real yields, in the same week | This is well known |
+| The same-week gold–S&P 500 correlation moves from −0.13 (2012–2018) to +0.23 (2019–2025) | After controlling for the dollar and real yields, most of the change disappears and is no longer statistically clear |
+| Adding oil, macro or Bitcoin to VAR/VARIMA does not beat a "next week's return = 0" forecast | A useful negative result, but not a discovery |
+| RNN/LSTM look slightly better at a 13-week horizon | The gain is uncertain, and the RNN does almost as well as a constant forecast |
 
-Feedback welcome!
+So far, the main message is "co-movement does not mean forecasting power". That is a fair methodological point but a weak headline. Finding a sharper insight is the main job ahead.
+
+## 5. Running the code
+
+The data files are **not** on GitHub: the repo ignores `data/`, and provider data should not be shared publicly. Ask me for `reference-us-weekly-gold_data.zip` and unzip it inside this folder, so the files end up in `reference-us-weekly-gold/data/`. Then:
+
+```bash
+pip install -r requirements.txt
+python run.py        # about 2 minutes; rebuilds all results and runs the checks
+```
+
+You can also rebuild the data with `python src/fetch_data.py`, `python src/build_oil_input.py` and `python src/build_macro_input.py`. Freshly downloaded data may differ slightly from the snapshot.
+
+## 6. Where to read
+
+| File | Read it for |
+|---|---|
+| This note | Context and status |
+| [`PRESENTATION_PLAN.md`](PRESENTATION_PLAN.md) | The four parts to claim, with ideas for going deeper |
+| [`REPORT.md`](REPORT.md) | The full analysis (Sections 1–4 map to the presentation parts) |
+| [`DATASET_CHOICE_AND_LIMITS.md`](DATASET_CHOICE_AND_LIMITS.md) | A more detailed Kaggle comparison and the limits of the claims |
+| [`results/release_scorecard.csv`](results/release_scorecard.csv) | All forecast error numbers in one table |
+| [`APPENDIX.md`](APPENDIX.md) and the other `.md` files | Supporting details for specific parts |
+
+## 7. Next steps
+
+1. Everyone skims this note, the presentation plan and `REPORT.md`.
+2. We decide together: keep this panel, go back to the Kaggle data, or use a course dataset.
+3. If we keep it, each person claims one part of the presentation plan and develops it.

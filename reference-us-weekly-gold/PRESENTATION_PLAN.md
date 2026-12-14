@@ -1,36 +1,89 @@
-# Final Rehearsal Plan: Weekly Gold, Co-movement, and Prediction
+# Presentation Plan: Claim a Part, Then Go Deeper
 
-**Core question:** If a market moves with gold, does it provide useful information before the next gold return is known?
+**Core question:** If a market moves with gold, does it give useful information *before* next week's gold return is known?
 
-**Format:** Three people with **4 / 4 / 5 minutes of core material**, plus about 1–2 minutes for the opening, handoffs and close. Rehearse for 14–15 minutes; these are planning estimates, not measured delivery times. The course slot is 18 minutes with a separate 3-minute Q&A. Each speaker should state their actual contribution in English. The [main report](REPORT.md) uses the same sequence.
+**Course format:** 18-minute presentation and 3 minutes of Q&A. Every member presents and states their own contribution in English. The professor asks us to explain:
 
-## Slide and speaker plan
+1. how we preprocessed and curated the data
+2. which (multivariate) methods we used, and why
+3. the objectives of the analysis
+4. our own critical commentary on the results, and the non-trivial insights
 
-| Timing | Owner | Slide and claim | Evidence or suggested wording |
+## How to use this plan
+
+The current material is an **AI-generated first pass** (see [TEAM_NOTE.md](TEAM_NOTE.md)). The four parts below follow the [report](REPORT.md). Each person claims one part, checks the existing work, and then goes deeper using the ideas listed, or their own. If we have fewer than four people, merge Parts C and D. If we have more, split Part D.
+
+| Part | Topic | Owner | Suggested time |
 |---|---|---|---|
-| 0:00–0:30 | Speaker 1 | **1. Research question** | “Markets can move with gold in the same week. We wanted to see whether that means they help predict the next week.” |
-| 0:30–2:00 | Speaker 1 | **2. Weekly panel and forecast time** | The original Kaggle data were monthly Indian prices; the question changed to weekly dollar gold. Eight long-history market series, four additions in the shorter common panel. Explain a forecast cutoff in plain language; do not list every variable or provider aloud. [Dataset choice](DATASET_CHOICE_AND_LIMITS.md). |
-| 2:00–4:30 | Speaker 1 | **3. Why log returns, and why start simple?** | Show [price, returns, and ACF/PACF](results/weekly_diagnostics.png). Explain why differencing is needed, why lag 52 did not justify GLD seasonality, and why zero return is the first benchmark. |
-| 4:30–6:30 | Speaker 2 | **4. Same-week co-movement** | Gold–S&P 500 raw correlation changes from −0.13 to +0.23. Use the controlled slope table to show why this is weaker after accounting for the dollar and real yield. Do not say those variables caused the change. |
-| 6:30–8:30 | Speaker 2 | **5. Who leads?** | GDX is around +0.8 in the same week, but its one-week lead changes from +0.16 to −0.03. If time permits, mention that BTC's familiar narrative also did not produce a one-week lead. |
-| 8:30–10:30 | Speaker 3 | **6. Is there a test-set gain from more inputs?** | A compact CCM/ECCM graphic motivates order checking; a paired forecast table is the answer. On the same 365 one-week test dates, no oil VAR(1) beats the zero benchmark. Say in one sentence that the expanded VARIMA refits did not establish a macro/BTC gain. Leave root constraints and grids for Q&A. |
-| 10:30–13:30 | Speaker 3 | **7. Longer horizons: stronger benchmark, then a neural check** | Use the 353-origin chart or scorecard. At 13 weeks, expanding VAR only barely improves over its matched historical mean. RNN and LSTM score 5.85 and 5.93 vs. 6.10 for the rolling mean, but the differences are uncertain. Then show that RNN with its own constant forecast is almost unchanged (5.86). Give this neural contrast 45–60 seconds, in place of more selection details. |
-| 13:30–15:00 | Team | **8. Takeaway, limitation, individual contributions** | Describe association and forecast gain separately. Say that the dates have been examined during project development; this is not an independent replication. Use the contribution statements that reflect actual work. |
+| A | Data, preprocessing and univariate models | *TBD* | 4 min |
+| B | Co-movement and lead–lag relationships | *TBD* | 4.5 min |
+| C | Multivariate forecasting: VAR/VARIMA and benchmarks | *TBD* | 4.5 min |
+| D | Longer horizons and advanced methods | *TBD* | 3.5 min |
+| — | Opening, takeaway and contributions (shared) | All | 1.5 min |
 
-## Handoffs
+Write your name in the Owner column when you claim a part.
 
-- **1 → 2:** “After removing the price trends, do these weekly changes move together, and does one usually move first?”
-- **2 → 3:** “We have described relationships. Now we can test whether they improve a prediction made before the outcome.”
-- **3 → close:** “At a longer horizon, matching the benchmark matters as much as choosing a more flexible model.”
+---
 
-## Backup only
+## Part A: Data, preprocessing and univariate models
 
-- **Why not use the Kaggle dataset?** [Dataset Choice and Limits](DATASET_CHOICE_AND_LIMITS.md).
-- **What happened after adding macro and crypto?** [Macro and Bitcoin](MACRO_AND_BITCOIN.md) plus the expanded VARIMA section of [the report](REPORT.md).
-- **Did the neural model learn a sequence?** [Matched RNN/LSTM and the constant-output check](NEURAL_ROLLOUT.md).
-- **Why not correct the residuals?** [WPD and residual ARIMA](WPD_AND_RESIDUAL_ARIMA.md). Neighboring errors overlap; use the maturity date, not an unavailable lag-one error.
-- **What about spectrum or wavelet results?** [Appendix](APPENDIX.md). Do not introduce either into the main talk unless it replaces another slide.
+**Covers requirement 1 (preprocessing) and sets up the objective.**
 
-If rehearsal runs long, omit BTC in slide 5 and keep only WTI, Brent, and zero in slide 6. If it runs short, explain why zero and rolling mean are different tests, rather than adding an appendix method.
+- **Already done:** dataset switch rationale; weekly alignment of eight series; log returns; ADF/KPSS tests; ACF/PACF/EACF; ARIMA/SARIMA selection. The no-drift random walk (forecast: next week's return = 0) is chosen as the benchmark.
+- **Key files:** [REPORT.md §1–2](REPORT.md), [DATASET_CHOICE_AND_LIMITS.md](DATASET_CHOICE_AND_LIMITS.md), [data/README.md](data/README.md), `src/diagnostics.py`, `results/weekly_diagnostics.png`, `results/weekly_all_acf.png`
+- **Ideas to go deeper:**
+  - Test for structural breaks (e.g., Chow or Bai–Perron), rather than assuming the 2018/2019 split.
+  - Show volatility clustering more clearly (squared returns, a GARCH fit; see [APPENDIX.md](APPENDIX.md)) and discuss what it means for the forecast intervals.
+  - Do a sensitivity check of the alignment rules (e.g., Wednesday vs. Friday week endings) to see whether the results change.
+- **Critical-commentary angle:** what GLD can and cannot represent; data-provider and timing limits.
 
-**Example contribution statements, only if accurate:** “I prepared the release-aligned weekly inputs and diagnostics.” “I tested and interpreted the contemporaneous and lagged relationships.” “I implemented and checked the matched forecasts across horizons.”
+## Part B: Co-movement and lead–lag relationships
+
+**Covers the descriptive multivariate analysis, and is currently our best candidate for a non-trivial insight.**
+
+- **Already done:** same-week and one-week-lead correlations for all series. The gold–S&P 500 sign switch (−0.13 → +0.23) mostly disappears after controlling for the dollar and real yields. GDX's lead weakens over time. Oil innovation correlations are also computed.
+- **Key files:** [REPORT.md §4](REPORT.md), `src/relationships.py`, `src/oil_tsa.py`, `results/weekly_cross_relationships.png`, `results/gold_equity_sensitivity.csv`
+- **Ideas to go deeper:**
+  - Explain *when* the gold–equity relationship changed: rolling-window or event-based analysis (2020 COVID shock, 2022 rate hikes).
+  - Try a time-varying model (rolling VAR, or a DCC-GARCH correlation) instead of a two-period split.
+  - Run Granger causality tests with proper multiple-testing control, and present them as a clear table.
+- **Critical-commentary angle:** the difference between correlation, conditional association and causation.
+
+## Part C: Multivariate forecasting with VAR/VARIMA
+
+**Covers requirement 2 (which multivariate methods, and why).**
+
+- **Already done:** CCM/ECCM order screening; VAR and restricted VARIMA order selection; oil-added models; macro/Bitcoin extension. None of them beats the zero-return benchmark on 365 test weeks.
+- **Key files:** [REPORT.md §3](REPORT.md), [MACRO_AND_BITCOIN.md](MACRO_AND_BITCOIN.md), `src/orders.py`, `src/oil_tsa.py`, `src/macro_btc_tsa.py`, `results/eccm_screen.png`, `results/release_scorecard.csv`
+- **Ideas to go deeper:**
+  - Add formal forecast comparison tests (Diebold–Mariano) next to the block-bootstrap intervals.
+  - Compare against standard R tools (e.g., the `MTS` package) to cross-check our Python VARMA results.
+  - Evaluate direction accuracy or forecast intervals, not only MAE. A model can fail on MAE but still help with risk.
+  - Impulse response and forecast-error variance decomposition: they describe the system even when point forecasts do not improve.
+- **Critical-commentary angle:** why a good in-sample fit does not guarantee out-of-sample gains, and why the benchmark matters.
+
+## Part D: Longer horizons and advanced methods
+
+**Shows the methods beyond the classical toolbox, with an honest evaluation.**
+
+- **Already done:** recursive 1-, 4- and 13-week rollouts with fixed, expanding and rolling fits; RNN/LSTM with a constant-output check; wavelet packet decomposition (WPD) with residual ARIMA; FFT/STFT and wavelet coherence (descriptive only).
+- **Key files:** [MULTI_WEEK_ROLLOUT.md](MULTI_WEEK_ROLLOUT.md), [NEURAL_ROLLOUT.md](NEURAL_ROLLOUT.md), [WPD_AND_RESIDUAL_ARIMA.md](WPD_AND_RESIDUAL_ARIMA.md), [APPENDIX.md](APPENDIX.md), `src/rollout.py`, `src/neural_rollout.py`, `src/wpd_residual.py`
+- **Ideas to go deeper:**
+  - Find out whether the RNN/LSTM 13-week gain is real: several random seeds, a significance test, and a check against the rolling mean.
+  - Choose one time–frequency method (wavelet coherence is the most visual) and interpret one clear finding, instead of showing all of them.
+  - Discuss whether long-horizon gains just reflect the historical upward drift of gold.
+- **Critical-commentary angle:** more complex models vs. stronger simple benchmarks; the risk of finding patterns by trying many models.
+
+---
+
+## Shared opening and closing
+
+- **Opening (all, ~30 s):** state the research question and why we chose a weekly dollar gold panel.
+- **Closing (all, ~1 min):** one-sentence takeaway from each part, the main limitations, and each person's contribution in one sentence.
+- **Handoffs:** A → B: "Now that the data are stationary, do these markets move together?" B → C: "Moving together is not the same as predicting. Let us test forecasts." C → D: "What about longer horizons and more flexible models?"
+
+## Backup for Q&A
+
+- *Why not the Kaggle dataset?* → [TEAM_NOTE.md](TEAM_NOTE.md), [DATASET_CHOICE_AND_LIMITS.md](DATASET_CHOICE_AND_LIMITS.md)
+- *Is the test period truly unseen?* → No. It was examined during development; say so openly.
+- *Which number should I quote?* → Use [results/release_scorecard.csv](results/release_scorecard.csv), and say whether it is a 365-week one-step or a 353-origin multi-week result.

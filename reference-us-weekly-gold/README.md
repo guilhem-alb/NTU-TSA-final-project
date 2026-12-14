@@ -1,13 +1,13 @@
 # Weekly Gold Returns: Co-movement or Forecasting Information?
 
-> **Team: please read [TEAM_NOTE.md](TEAM_NOTE.md) first.** This folder is a reference only, not our agreed direction. The note explains why it uses a U.S. weekly panel instead of the Indian Kaggle data, and that it has not produced a strong insight yet. Data snapshots and forecast files are not committed (see the note for how to get or rebuild them).
+> **Team: please read [TEAM_NOTE.md](TEAM_NOTE.md) first.** This folder is an AI-generated first draft for reference, not our agreed direction. The note explains the background, why it uses a U.S. weekly panel instead of the Indian Kaggle data, and that it has not produced a strong insight yet. Data snapshots and forecast files are not committed; see the note for how to get or rebuild them.
 
 Consolidated all-English Time Series Analytics project. The release was rebuilt from fixed inputs, with the extended VARIMA and time-frequency comparisons rerun where the dataset had outgrown the earlier results.
 
 | Start here | Use it for |
 |---|---|
 | [REPORT.md](REPORT.md) | The complete analysis, in the order used for the talk |
-| [PRESENTATION_PLAN.md](PRESENTATION_PLAN.md) | Three-speaker plan for the 14–15 minute rehearsal |
+| [PRESENTATION_PLAN.md](PRESENTATION_PLAN.md) | Four parts for team members to claim and develop, for the 18-minute slot |
 | [ANALYSIS_COVERAGE.md](ANALYSIS_COVERAGE.md) | Which data and dates each experiment uses; which models were rerun |
 | [Generated scorecard](results/release_scorecard.csv) | Verified numbers, grouped by the 365-week or 353-origin comparison |
 | [DATASET_CHOICE_AND_LIMITS.md](DATASET_CHOICE_AND_LIMITS.md) | Original Kaggle comparison and what the results can and cannot support |
@@ -27,7 +27,7 @@ python -m pip install -r requirements.txt
 python run.py
 ```
 
-The private ZIP contains both fixed weekly inputs. From a code-only checkout, run `python src/fetch_data.py` then `python src/build_oil_input.py` and `python src/build_macro_input.py` first. Provider downloads may be rate-limited or revised, so a freshly downloaded panel need not match the snapshot exactly. The fetch scripts do not overwrite the snapshots by default.
+The data snapshots are shared privately as `reference-us-weekly-gold_data.zip` (unzip it here so the files land in `data/`). Without the ZIP, run `python src/fetch_data.py` then `python src/build_oil_input.py` and `python src/build_macro_input.py` first. Provider downloads may be rate-limited or revised, so a freshly downloaded panel need not match the snapshot exactly. The fetch scripts do not overwrite the snapshots by default.
 
 | Path | Purpose |
 |---|---|

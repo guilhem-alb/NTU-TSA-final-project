@@ -129,4 +129,4 @@ Limitations: GLD is a proxy for dollar gold exposure. The two date ranges are an
 
 A separate [macro and Bitcoin extension](MACRO_AND_BITCOIN.md) aligns CPI to release dates and checks the additional predictors on a common shorter training period. It does not change the core conclusion. A separate [multi-week rollout](MULTI_WEEK_ROLLOUT.md) compares fixed and walk-forward fits at 1, 4, and 13 weeks; at longer horizons, fitted historical drift is a stronger benchmark than zero return.
 
-For delivery, use the [three-person presentation plan](PRESENTATION_PLAN.md); the core story does not require any advanced appendix slides.
+For delivery, see the [presentation plan](PRESENTATION_PLAN.md): each team member claims one part and develops it further.
