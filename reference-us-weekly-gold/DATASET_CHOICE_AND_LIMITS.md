@@ -19,7 +19,7 @@
 2. **Separate gold exposure from local currency translation.** In a rupee local-price study, USD/INR is part of how global dollar gold translates to a local quote, together with local price differences. That is an interesting question in its own right. Here, we want to ask whether the broad dollar has additional information about a gold proxy already quoted in USD.
 3. **Make the comparisons easier to interpret and check.** We can identify the S&P 500 as an index, distinguish GLD from miners and silver, and test WTI and Brent separately. We can also track observation dates and omit monthly CPI rather than silently repeating it across weeks. The new panel still has data-provider, closing-time, and futures-roll limitations; it does not solve them by construction.
 
-The switch changes the market, target, frequency, predictors, and period at once. It is **not** a controlled test that the U.S. panel or its predictions are better than Kaggle's. Do not rank forecast errors across the two panels. The original data remain a sensible choice if the group wants an India-focused currency-decomposition project.
+The switch changes the market, target, frequency, predictors, and period at once. It is **not** a controlled test that the U.S. panel or its predictions are better than Kaggle's. Do not rank forecast errors across the two panels. The original data remain a sensible choice if the group wants a local-price and currency-decomposition project.
 
 ## 3. The insights are real but limited
 
@@ -35,4 +35,4 @@ There are only 365 weeks on each side of the split. Returns are noisy, financial
 
 ### Suggested 25-second explanation for the group
 
-> We started with Kaggle's monthly Indian gold data, which are better suited to a question about local prices and exchange rates. We rebuilt a U.S. weekly panel because our question is whether cross-market information helps predict next week's dollar gold return. The panel makes that comparison possible, but the forecasting gains were small or absent. The main result is the gap between same-week co-movement and useful advance information.
+> We started with the [Kaggle dataset](https://www.kaggle.com/datasets/somyaagarwal69/gold-forecasting), whose monthly rupee gold prices are better suited to a question about local prices and exchange rates. We rebuilt a U.S. weekly panel because our question is whether cross-market information helps predict next week's dollar gold return. The panel makes that comparison possible, but the forecasting gains were small or absent. The main result is the gap between same-week co-movement and useful advance information.

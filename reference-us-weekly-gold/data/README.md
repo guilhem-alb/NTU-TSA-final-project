@@ -1,6 +1,6 @@
 # Data Dictionary and Provenance
 
-This panel was built for this project. It is not the India-focused Kaggle dataset discussed earlier. The analytic sample has 730 Fridays: 365 weeks in 2012–2018 and 365 in 2019–2025. The input snapshots also retain several December 2011 observations to initialize differencing. The incomplete week containing December 31, 2025 was excluded.
+This panel was built for this project. It is not the [Kaggle dataset](https://www.kaggle.com/datasets/somyaagarwal69/gold-forecasting) discussed earlier. The analytic sample has 730 Fridays: 365 weeks in 2012–2018 and 365 in 2019–2025. The input snapshots also retain several December 2011 observations to initialize differencing. The incomplete week containing December 31, 2025 was excluded.
 
 ## Core snapshot: `weekly_input.csv`
 

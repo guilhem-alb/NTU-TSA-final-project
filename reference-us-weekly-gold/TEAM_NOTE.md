@@ -2,7 +2,7 @@
 
 **TL;DR**
 - This folder holds an AI-generated first draft of the project. Treat it as a starting point, not a final result.
-- It uses a U.S. weekly gold panel instead of the Indian Kaggle dataset (reasons in Section 2).
+- It uses a U.S. weekly gold panel instead of the [Kaggle dataset](https://www.kaggle.com/datasets/somyaagarwal69/gold-forecasting) (reasons in Section 2).
 - The pipeline runs and the numbers check out, but **we do not have a strong, non-trivial insight yet.**
 - Proposal: each of us claims one part of the [presentation plan](PRESENTATION_PLAN.md) and develops it further.
 
@@ -15,17 +15,17 @@
 
 **What this means:** this is a quick AI-assisted exploration. None of us has deeply reviewed the methods or the interpretations yet. Please read it critically. The professor wants our own critical commentary, so we should not present the AI's wording as our own conclusions without checking it.
 
-## 2. Why not the Indian Kaggle dataset?
+## 2. Why not the Kaggle dataset?
 
 | Issue | Kaggle `GoldUP.csv` | This draft |
 |---|---|---|
 | Frequency and size | Monthly, 239 observations (Oct 2000 – Aug 2020) | Weekly, 730 observations (2012–2025): 365 weeks to fit, 365 to test |
-| Gold price | Indian rupee price (matches the RBI Mumbai series) | GLD return in U.S. dollars |
+| Gold price | Rupee price, INR per 10 g (matches the RBI Mumbai series) | GLD return in U.S. dollars |
 | Interpretation | The rupee price mixes the world gold price with the USD/INR exchange rate, so a link with `USD_INR` partly comes from how the price is defined | Gold is quoted in dollars, so we can test the dollar index as a separate variable |
 | Timing | Monthly CPI and rates have no release dates, so we cannot tell when each value was known | Each week records its observation dates; CPI is aligned to BLS release dates |
-| Natural question | Indian local prices and currency translation | Gold as a global market: co-movement with miners, silver, equities, the dollar, real rates and oil |
+| Natural question | Local rupee prices and currency translation | Gold as a global market: co-movement with miners, silver, equities, the dollar, real rates and oil |
 
-The Kaggle data could still support an India-focused project. The switch is a change of research question, not proof that one dataset is "better".
+The Kaggle data could still support a project on local prices and exchange rates. The switch is a change of research question, not proof that one dataset is "better".
 
 ## 3. What is in the new dataset
 

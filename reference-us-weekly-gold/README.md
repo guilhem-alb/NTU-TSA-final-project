@@ -1,6 +1,6 @@
 # Weekly Gold Returns: Co-movement or Forecasting Information?
 
-> **Team: please read [TEAM_NOTE.md](TEAM_NOTE.md) first.** This folder is an AI-generated first draft for reference, not our agreed direction. The note explains the background, why it uses a U.S. weekly panel instead of the Indian Kaggle data, and that it has not produced a strong insight yet. Data snapshots and forecast files are not committed; see the note for how to get or rebuild them.
+> **Team: please read [TEAM_NOTE.md](TEAM_NOTE.md) first.** This folder is an AI-generated first draft for reference, not our agreed direction. The note explains the background, why it uses a U.S. weekly panel instead of the [Kaggle dataset](https://www.kaggle.com/datasets/somyaagarwal69/gold-forecasting), and that it has not produced a strong insight yet. Data snapshots and forecast files are not committed; see the note for how to get or rebuild them.
 
 Consolidated all-English Time Series Analytics project. The release was rebuilt from fixed inputs, with the extended VARIMA and time-frequency comparisons rerun where the dataset had outgrown the earlier results.
 
