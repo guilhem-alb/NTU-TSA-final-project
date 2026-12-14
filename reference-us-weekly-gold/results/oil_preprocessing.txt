@@ -1,0 +1,4 @@
+WTI daily observations <=0: {Timestamp('2020-04-20 00:00:00'): -37.630001068115234}
+WTI week close fallback count: 1 normalized first close: 100.0
+Brent daily observations <=0: {}
+Brent week close fallback count: 4 normalized first close: 100.0

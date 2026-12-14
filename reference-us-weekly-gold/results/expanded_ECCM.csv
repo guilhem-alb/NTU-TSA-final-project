@@ -1,0 +1,141 @@
+block,p,q,ECCM_p
+six,0,0,4.172406135316725e-06
+six,0,1,0.0031626375461256567
+six,0,2,0.0024703332273841084
+six,0,3,0.0029089835363673763
+six,0,4,0.017270297549753646
+six,0,5,0.09165706014073105
+six,0,6,0.012193106332394713
+six,1,0,0.3086911506675164
+six,1,1,0.159146281540559
+six,1,2,0.8331211103438059
+six,1,3,0.08387645696108521
+six,1,4,0.8736038975439134
+six,1,5,0.5417314137727901
+six,1,6,0.9485757356291208
+six,2,0,0.7749348225392807
+six,2,1,0.9313289581334591
+six,2,2,0.8485290136194062
+six,2,3,0.9999579947945919
+six,2,4,0.9998805975493751
+six,2,5,0.9999932192469272
+six,2,6,0.999249170963041
+six,3,0,0.9990392345398645
+six,3,1,0.9928281550469871
+six,3,2,0.9988711997732619
+six,3,3,0.9954468643098383
+six,3,4,0.8727814538025399
+six,3,5,0.9999993187727291
+six,3,6,0.999992977530587
+WTI before macro,0,0,6.683900343643657e-07
+WTI before macro,0,1,0.0006318724455500001
+WTI before macro,0,2,0.00045000268895208485
+WTI before macro,0,3,0.0006806280859024272
+WTI before macro,0,4,0.021134363867388928
+WTI before macro,0,5,0.09140902297540805
+WTI before macro,0,6,0.029515937233425972
+WTI before macro,1,0,0.3294443097871331
+WTI before macro,1,1,0.5276036618279423
+WTI before macro,1,2,0.8582431374441774
+WTI before macro,1,3,0.17659749235447958
+WTI before macro,1,4,0.9174239867650659
+WTI before macro,1,5,0.5498308447655598
+WTI before macro,1,6,0.9867789100244747
+WTI before macro,2,0,0.8922872570822465
+WTI before macro,2,1,0.9900572941651316
+WTI before macro,2,2,0.9843938612547671
+WTI before macro,2,3,0.999865462521706
+WTI before macro,2,4,0.9710567714430108
+WTI before macro,2,5,0.9991366302660486
+WTI before macro,2,6,0.9992075414331668
+WTI before macro,3,0,0.999877786683724
+WTI before macro,3,1,0.9995602339943728
+WTI before macro,3,2,0.9997043174781505
+WTI before macro,3,3,0.9999303981609834
+WTI before macro,3,4,0.9979313266601519
+WTI before macro,3,5,0.9999764854857385
+WTI before macro,3,6,0.9999991442390105
+WTI + four additions,0,0,0.0007852573749992624
+WTI + four additions,0,1,0.017047718342610887
+WTI + four additions,0,2,0.060095988284431044
+WTI + four additions,0,3,0.17891154327879688
+WTI + four additions,0,4,0.509966149896682
+WTI + four additions,0,5,0.5452797924147547
+WTI + four additions,0,6,0.17624543615324614
+WTI + four additions,1,0,0.8252094290505613
+WTI + four additions,1,1,0.9779541992515572
+WTI + four additions,1,2,0.9957917496094671
+WTI + four additions,1,3,0.9929200031854124
+WTI + four additions,1,4,0.9990612942985068
+WTI + four additions,1,5,0.7944149024344205
+WTI + four additions,1,6,0.999993661548134
+WTI + four additions,2,0,0.999974227731178
+WTI + four additions,2,1,0.9999999971188077
+WTI + four additions,2,2,0.999848389350654
+WTI + four additions,2,3,0.9999999806693334
+WTI + four additions,2,4,0.9881571958934374
+WTI + four additions,2,5,0.9999992089835552
+WTI + four additions,2,6,0.9999999400526681
+WTI + four additions,3,0,0.999999999999999
+WTI + four additions,3,1,0.9999999999896413
+WTI + four additions,3,2,1.0
+WTI + four additions,3,3,0.9999999076827957
+WTI + four additions,3,4,0.9999978650686296
+WTI + four additions,3,5,0.9999999875956512
+WTI + four additions,3,6,0.9999999983513683
+Brent + four additions,0,0,0.0031193641103905464
+Brent + four additions,0,1,0.06228263302069199
+Brent + four additions,0,2,0.14265911602069614
+Brent + four additions,0,3,0.31121720719345275
+Brent + four additions,0,4,0.5385134179758216
+Brent + four additions,0,5,0.5854914066868118
+Brent + four additions,0,6,0.25379281330939446
+Brent + four additions,1,0,0.9177434379370253
+Brent + four additions,1,1,0.9409248219368301
+Brent + four additions,1,2,0.9981706773897042
+Brent + four additions,1,3,0.9973237140149446
+Brent + four additions,1,4,0.9966170847858309
+Brent + four additions,1,5,0.6800962818727262
+Brent + four additions,1,6,0.99996610168788
+Brent + four additions,2,0,0.999974601635973
+Brent + four additions,2,1,0.9999999996395974
+Brent + four additions,2,2,0.9995302014736919
+Brent + four additions,2,3,0.999999901222328
+Brent + four additions,2,4,0.999195551164596
+Brent + four additions,2,5,0.9999982266859931
+Brent + four additions,2,6,0.9999999995925605
+Brent + four additions,3,0,0.999999999999995
+Brent + four additions,3,1,0.9999999974551766
+Brent + four additions,3,2,0.9999999999969116
+Brent + four additions,3,3,0.9999999958511651
+Brent + four additions,3,4,0.9999999531564948
+Brent + four additions,3,5,0.9999999998899616
+Brent + four additions,3,6,0.9999999999986332
+both oils + four additions,0,0,0.00028615591016639284
+both oils + four additions,0,1,0.0060314954340422436
+both oils + four additions,0,2,0.03753828886121619
+both oils + four additions,0,3,0.08357202640546227
+both oils + four additions,0,4,0.3313498805520218
+both oils + four additions,0,5,0.4546544385737975
+both oils + four additions,0,6,0.31029033816923524
+both oils + four additions,1,0,0.8645005978685566
+both oils + four additions,1,1,0.8903941673959946
+both oils + four additions,1,2,0.9996947698421573
+both oils + four additions,1,3,0.9928504283850477
+both oils + four additions,1,4,0.9950406984661474
+both oils + four additions,1,5,0.9885775923900789
+both oils + four additions,1,6,0.9999999856161699
+both oils + four additions,2,0,0.9999991575659078
+both oils + four additions,2,1,0.9999999999636602
+both oils + four additions,2,2,0.9999949637744631
+both oils + four additions,2,3,0.9999964018889574
+both oils + four additions,2,4,0.9947477790211587
+both oils + four additions,2,5,0.9999999999822261
+both oils + four additions,2,6,0.9999999999986482
+both oils + four additions,3,0,1.0
+both oils + four additions,3,1,0.9999999993904812
+both oils + four additions,3,2,0.9999999999987302
+both oils + four additions,3,3,0.9999999999060828
+both oils + four additions,3,4,0.9999999999593309
+both oils + four additions,3,5,0.9999999999341677
+both oils + four additions,3,6,0.9999999999989708

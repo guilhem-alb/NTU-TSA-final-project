@@ -1,0 +1,67 @@
+series  ADF_level_p  KPSS_level_p  ADF_changes_p  KPSS_changes_p    ACF1   PACF1   ACF52  LjungBox12_p
+   CPI       0.0719        0.0464            0.0             0.1 -0.0009 -0.0009 -0.0160        0.9014
+   BTC       0.9344        0.0118            0.0             0.1  0.0595  0.0595 -0.0492        0.6212
+   VIX       0.0019        0.0100            0.0             0.1 -0.1970 -0.1970 -0.0699        0.1400
+ Curve       0.3359        0.0313            0.0             0.1 -0.1350 -0.1350 -0.0952        0.6825
+Fixed lags and within-block AIC/BIC:
+GLD only AIC 1 BIC 0
+   block  p  train_n  test_n       AIC       BIC  resid_LB12_p     MAE  delta_vs_zero       lo      hi
+GLD only  1      205     365 819.52451 826.17053       0.61818 1.59635        0.01085 -0.00942 0.03137
+market baseline AIC 4 BIC 0
+          block  p  train_n  test_n       AIC       BIC  resid_LB12_p     MAE  delta_vs_zero       lo      hi
+market baseline  1      205     365 817.93887 844.52295       0.42931 1.61092        0.02542 -0.02041 0.06935
+plus CPI AIC 4 BIC 0
+   block  p  train_n  test_n       AIC       BIC  resid_LB12_p     MAE  delta_vs_zero       lo      hi
+plus CPI  1      205     365 819.31788 849.22497       0.44054 1.61844        0.03294 -0.01332 0.07726
+plus inflation and curve AIC 4 BIC 0
+                   block  p  train_n  test_n       AIC       BIC  resid_LB12_p     MAE  delta_vs_zero      lo      hi
+plus inflation and curve  1      205     365 819.89472 853.12482       0.50275 1.65191        0.06641 0.00888 0.12277
+plus VIX AIC 4 BIC 0
+   block  p  train_n  test_n       AIC       BIC  resid_LB12_p     MAE  delta_vs_zero       lo      hi
+plus VIX  1      205     365 819.79009 849.69718       0.42676 1.60467        0.01917 -0.02726 0.06288
+plus BTC AIC 4 BIC 0
+   block  p  train_n  test_n       AIC       BIC  resid_LB12_p     MAE  delta_vs_zero       lo      hi
+plus BTC  1      205     365 819.93485 849.84194       0.43127 1.61016        0.02466 -0.02114 0.06874
+full extension AIC 0 BIC 0
+         block  p  train_n  test_n       AIC       BIC  resid_LB12_p     MAE  delta_vs_zero      lo      hi
+full extension  1      205     365 823.55793 863.43405       0.49925 1.64622        0.06072 0.00275 0.11828
+                   block  delta_vs_market_baseline       lo       hi
+                GLD only                  -0.01457 -0.06006  0.03399
+          full extension                   0.03530  0.00312  0.06740
+         market baseline                   0.00000  0.00000  0.00000
+                plus BTC                  -0.00076 -0.00133 -0.00015
+                plus CPI                   0.00752 -0.00606  0.02050
+                plus VIX                  -0.00625 -0.01769  0.00336
+plus inflation and curve                   0.04099  0.01090  0.07060
+  system  p  p_AIC  p_BIC    MAE  Portmanteau_p
+   macro  0      1      0 1.5815         0.2496
+   macro  1      1      0 1.6323         0.3614
+     BTC  0      0      0 1.5815         0.5429
+     BTC  1      0      0 1.5932         0.6417
+    risk  0      2      0 1.5815         0.0751
+    risk  1      2      0 1.5931         0.6865
+    risk  2      2      0 1.6191         0.8696
+combined  0      0      0 1.5815         0.7597
+combined  1      0      0 1.6217         0.7250
+    era variable   n  same_week_r  variable_leads_r  conditional_slope      lo     hi
+2015-18      BTC 208      -0.0842           -0.0309            -0.0037 -0.0214 0.0140
+2015-18      CPI 208      -0.0810            0.0157             0.3426 -1.6807 2.3660
+2015-18    Curve 208      -0.3616            0.0014             0.0164 -0.0218 0.0546
+2015-18      VIX 208       0.2008           -0.0153            -0.0043 -0.0183 0.0097
+2015-18    SP500 208      -0.1726           -0.0149             0.0071 -0.1163 0.1306
+2015-18      GDX 208       0.8129            0.2237             0.1368  0.0433 0.2302
+2019-25      BTC 364       0.1924           -0.0404            -0.0070 -0.0412 0.0272
+2019-25      CPI 364      -0.0501           -0.0087            -0.1200 -1.1194 0.8794
+2019-25    Curve 364      -0.0272            0.0103             0.0022 -0.0213 0.0257
+2019-25      VIX 364      -0.0741            0.0721             0.0093 -0.0078 0.0264
+2019-25    SP500 364       0.2263           -0.1410            -0.1075 -0.2196 0.0046
+2019-25      GDX 364       0.8207           -0.0263             0.0325 -0.0678 0.1328
+ period  BTC_SP500_same_r  GLD_BTC_controlled_slope  slope_lo  slope_hi  CPI_release_weeks  CPI_same_week_r  CPI_next_week_r  constant_train_mean  constant_delta_vs_zero  delta_lo  delta_hi
+2015-18           0.08793                  -0.00664  -0.02358   0.01029                 48         -0.20061          0.05442              0.02528                -0.00402   -0.0063   -0.0018
+2019-25           0.19596                   0.02125  -0.00258   0.04508                 83         -0.09308         -0.01932              0.02528                -0.00402   -0.0063   -0.0018
+                       block     MAE  delta_vs_mean13       lo      hi
+       trailing 13-week mean 1.06290          0.00000  0.00000 0.00000
+                gold history 1.02575         -0.03715 -0.08561 0.00600
+               gold plus VIX 1.02894         -0.03396 -0.08030 0.00546
+           gold plus Bitcoin 1.02676         -0.03614 -0.08578 0.00982
+gold plus macro/risk/Bitcoin 1.02585         -0.03705 -0.08626 0.00826

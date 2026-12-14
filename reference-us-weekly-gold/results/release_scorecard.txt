@@ -1,0 +1,51 @@
+                       panel                                 method  horizon_weeks  MAE_percentage_points  evaluation_n                  source_file
+            A: market weekly                VAR(1): six core inputs              1               1.631294           365        oil_VAR_increment.csv
+            A: market weekly                            Zero return              1               1.585501           365        oil_VAR_increment.csv
+            A: market weekly                     VAR(1): core + WTI              1               1.626589           365        oil_VAR_increment.csv
+            A: market weekly                   VAR(1): core + Brent              1               1.625568           365        oil_VAR_increment.csv
+            A: market weekly               VAR(1): core + both oils              1               1.625912           365        oil_VAR_increment.csv
+          B: expanded weekly                        AIC VARIMA: six              1               1.610450           365 expanded_VARIMA_selected.csv
+          B: expanded weekly                        BIC VARIMA: six              1               1.580381           365 expanded_VARIMA_selected.csv
+          B: expanded weekly       AIC VARIMA: WTI + four additions              1               9.373949           365 expanded_VARIMA_selected.csv
+          B: expanded weekly       BIC VARIMA: WTI + four additions              1               1.580381           365 expanded_VARIMA_selected.csv
+          B: expanded weekly     AIC VARIMA: Brent + four additions              1               9.530859           365 expanded_VARIMA_selected.csv
+          B: expanded weekly     BIC VARIMA: Brent + four additions              1               1.580381           365 expanded_VARIMA_selected.csv
+          B: expanded weekly AIC VARIMA: both oils + four additions              1              13.965388           365 expanded_VARIMA_selected.csv
+          B: expanded weekly BIC VARIMA: both oils + four additions              1               1.580381           365 expanded_VARIMA_selected.csv
+          B: expanded weekly                ARX(1): market baseline              1               1.610917           365           macro_ARX_grid.csv
+          B: expanded weekly                       ARX(1): plus CPI              1               1.618441           365           macro_ARX_grid.csv
+          B: expanded weekly                       ARX(1): plus BTC              1               1.610162           365           macro_ARX_grid.csv
+          B: expanded weekly                 ARX(1): full extension              1               1.646220           365           macro_ARX_grid.csv
+C: multi-week common origins                            Zero return              1               1.560172           353           rollout_scores.csv
+C: multi-week common origins                             Fixed mean              1               1.556303           353           rollout_scores.csv
+C: multi-week common origins                         Expanding mean              1               1.545681           353           rollout_scores.csv
+C: multi-week common origins                           Rolling mean              1               1.541818           353           rollout_scores.csv
+C: multi-week common origins                      Fixed full VAR(1)              1               1.622749           353           rollout_scores.csv
+C: multi-week common origins                  Expanding full VAR(1)              1               1.590283           353           rollout_scores.csv
+C: multi-week common origins                     Recursive full RNN              1               1.562220           353    neural_rollout_scores.csv
+C: multi-week common origins                    Recursive full LSTM              1               1.558085           353    neural_rollout_scores.csv
+C: multi-week common origins                              Raw ridge              1               1.545219           353               wpd_scores.csv
+C: multi-week common origins                              WPD ridge              1               1.553346           353               wpd_scores.csv
+C: multi-week common origins             WPD ridge + residual ARIMA              1               1.557558           353               wpd_scores.csv
+C: multi-week common origins                            Zero return              4               3.198759           353           rollout_scores.csv
+C: multi-week common origins                             Fixed mean              4               3.175882           353           rollout_scores.csv
+C: multi-week common origins                         Expanding mean              4               3.116801           353           rollout_scores.csv
+C: multi-week common origins                           Rolling mean              4               3.117974           353           rollout_scores.csv
+C: multi-week common origins                      Fixed full VAR(1)              4               3.207623           353           rollout_scores.csv
+C: multi-week common origins                  Expanding full VAR(1)              4               3.149492           353           rollout_scores.csv
+C: multi-week common origins                     Recursive full RNN              4               3.114043           353    neural_rollout_scores.csv
+C: multi-week common origins                    Recursive full LSTM              4               3.103167           353    neural_rollout_scores.csv
+C: multi-week common origins                              Raw ridge              4               3.103222           353               wpd_scores.csv
+C: multi-week common origins                              WPD ridge              4               3.117218           353               wpd_scores.csv
+C: multi-week common origins             WPD ridge + residual ARIMA              4               3.152730           353               wpd_scores.csv
+C: multi-week common origins                            Zero return             13               6.620816           353           rollout_scores.csv
+C: multi-week common origins                             Fixed mean             13               6.494379           353           rollout_scores.csv
+C: multi-week common origins                         Expanding mean             13               6.183224           353           rollout_scores.csv
+C: multi-week common origins                           Rolling mean             13               6.101998           353           rollout_scores.csv
+C: multi-week common origins                      Fixed full VAR(1)             13               6.473594           353           rollout_scores.csv
+C: multi-week common origins                  Expanding full VAR(1)             13               6.164421           353           rollout_scores.csv
+C: multi-week common origins                     Recursive full RNN             13               5.852059           353    neural_rollout_scores.csv
+C: multi-week common origins                    Recursive full LSTM             13               5.934431           353    neural_rollout_scores.csv
+C: multi-week common origins                              Raw ridge             13               6.369314           353               wpd_scores.csv
+C: multi-week common origins                              WPD ridge             13               6.168804           353               wpd_scores.csv
+C: multi-week common origins             WPD ridge + residual ARIMA             13               6.480194           353               wpd_scores.csv

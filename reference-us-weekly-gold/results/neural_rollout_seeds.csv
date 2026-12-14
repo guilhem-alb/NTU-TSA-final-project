@@ -1,0 +1,241 @@
+inputs,method,model,seed,epochs,h,MAE
+Gold only,Direct,RNN,71,24,1,1.6327378576887595
+Gold only,Direct,RNN,71,24,4,3.5027765121847283
+Gold only,Direct,RNN,71,24,13,7.253937673622925
+Gold only,Direct,RNN,72,12,1,1.5976132137065664
+Gold only,Direct,RNN,72,12,4,3.4671486940013088
+Gold only,Direct,RNN,72,12,13,7.462010136152741
+Gold only,Direct,RNN,73,24,1,1.5927238967652155
+Gold only,Direct,RNN,73,24,4,3.274783139149961
+Gold only,Direct,RNN,73,24,13,6.800773772068983
+Gold only,Direct,RNN,74,24,1,1.5915627823260603
+Gold only,Direct,RNN,74,24,4,3.336323970463786
+Gold only,Direct,RNN,74,24,13,6.990908778888312
+Gold only,Direct,RNN,75,12,1,1.6354223534337917
+Gold only,Direct,RNN,75,12,4,3.4296973608479475
+Gold only,Direct,RNN,75,12,13,7.088025383418481
+Gold only,Direct,LSTM,71,6,1,1.5742366512213009
+Gold only,Direct,LSTM,71,6,4,3.2266003185808034
+Gold only,Direct,LSTM,71,6,13,6.7639879013901565
+Gold only,Direct,LSTM,72,24,1,1.5829924215074993
+Gold only,Direct,LSTM,72,24,4,3.340403295493472
+Gold only,Direct,LSTM,72,24,13,7.351658911155155
+Gold only,Direct,LSTM,73,24,1,1.6167888148981773
+Gold only,Direct,LSTM,73,24,4,3.5217227394494035
+Gold only,Direct,LSTM,73,24,13,7.217663660253207
+Gold only,Direct,LSTM,74,12,1,1.5654306704355565
+Gold only,Direct,LSTM,74,12,4,3.32078652452926
+Gold only,Direct,LSTM,74,12,13,6.870203251051416
+Gold only,Direct,LSTM,75,12,1,1.555908510838303
+Gold only,Direct,LSTM,75,12,4,3.3344484681367814
+Gold only,Direct,LSTM,75,12,13,6.839292188418988
+Gold only,Recursive,RNN,71,40,1,1.6211986775913845
+Gold only,Recursive,RNN,71,40,4,3.1299411785332976
+Gold only,Recursive,RNN,71,40,13,5.840099620846216
+Gold only,Recursive,RNN,72,24,1,1.6481455571337063
+Gold only,Recursive,RNN,72,24,4,3.448200855614953
+Gold only,Recursive,RNN,72,24,13,9.21830597054229
+Gold only,Recursive,RNN,73,40,1,1.6507317922241345
+Gold only,Recursive,RNN,73,40,4,3.215482528506777
+Gold only,Recursive,RNN,73,40,13,6.790507667149709
+Gold only,Recursive,RNN,74,12,1,1.5548661494082454
+Gold only,Recursive,RNN,74,12,4,3.144328319137749
+Gold only,Recursive,RNN,74,12,13,6.496804877714423
+Gold only,Recursive,RNN,75,24,1,1.614497170029019
+Gold only,Recursive,RNN,75,24,4,3.2401693698852614
+Gold only,Recursive,RNN,75,24,13,7.304123594840325
+Gold only,Recursive,LSTM,71,6,1,1.5652958228092644
+Gold only,Recursive,LSTM,71,6,4,3.2120726769089685
+Gold only,Recursive,LSTM,71,6,13,6.717924476534092
+Gold only,Recursive,LSTM,72,6,1,1.562023037001924
+Gold only,Recursive,LSTM,72,6,4,3.186874258822993
+Gold only,Recursive,LSTM,72,6,13,6.624357217841112
+Gold only,Recursive,LSTM,73,24,1,1.58002675652848
+Gold only,Recursive,LSTM,73,24,4,3.2569672662557965
+Gold only,Recursive,LSTM,73,24,13,7.314542704446376
+Gold only,Recursive,LSTM,74,6,1,1.5690295650638189
+Gold only,Recursive,LSTM,74,6,4,3.294905522060424
+Gold only,Recursive,LSTM,74,6,13,7.549927302037441
+Gold only,Recursive,LSTM,75,24,1,1.5610709178443083
+Gold only,Recursive,LSTM,75,24,4,3.1622453596505893
+Gold only,Recursive,LSTM,75,24,13,6.322019492304122
+Six market series,Direct,RNN,71,24,1,1.6583294809932945
+Six market series,Direct,RNN,71,24,4,3.233493884927579
+Six market series,Direct,RNN,71,24,13,6.610956604097077
+Six market series,Direct,RNN,72,12,1,1.6460641870957418
+Six market series,Direct,RNN,72,12,4,3.569597823285739
+Six market series,Direct,RNN,72,12,13,6.966568654278124
+Six market series,Direct,RNN,73,12,1,1.6301296207739657
+Six market series,Direct,RNN,73,12,4,3.3435658272290913
+Six market series,Direct,RNN,73,12,13,6.9838836970434865
+Six market series,Direct,RNN,74,12,1,1.6368422605169897
+Six market series,Direct,RNN,74,12,4,3.2196551037992966
+Six market series,Direct,RNN,74,12,13,6.707863449729617
+Six market series,Direct,RNN,75,12,1,1.6285813185785467
+Six market series,Direct,RNN,75,12,4,3.2878899465885705
+Six market series,Direct,RNN,75,12,13,6.64905816207279
+Six market series,Direct,LSTM,71,6,1,1.5734122886059023
+Six market series,Direct,LSTM,71,6,4,3.2226579710326257
+Six market series,Direct,LSTM,71,6,13,6.749724692804925
+Six market series,Direct,LSTM,72,6,1,1.5858622509093143
+Six market series,Direct,LSTM,72,6,4,3.4033599276799236
+Six market series,Direct,LSTM,72,6,13,6.780823275122112
+Six market series,Direct,LSTM,73,6,1,1.5674744790061574
+Six market series,Direct,LSTM,73,6,4,3.2563843652594056
+Six market series,Direct,LSTM,73,6,13,7.092885190755964
+Six market series,Direct,LSTM,74,6,1,1.572872889623107
+Six market series,Direct,LSTM,74,6,4,3.2958795016607096
+Six market series,Direct,LSTM,74,6,13,6.7147376933998535
+Six market series,Direct,LSTM,75,6,1,1.5694119046973067
+Six market series,Direct,LSTM,75,6,4,3.300141898048722
+Six market series,Direct,LSTM,75,6,13,6.679088542254464
+Six market series,Recursive,RNN,71,12,1,1.6291749932473822
+Six market series,Recursive,RNN,71,12,4,3.1384015491784716
+Six market series,Recursive,RNN,71,12,13,6.14742497379455
+Six market series,Recursive,RNN,72,24,1,1.6021106773549685
+Six market series,Recursive,RNN,72,24,4,3.21824873717984
+Six market series,Recursive,RNN,72,24,13,6.970096732658814
+Six market series,Recursive,RNN,73,40,1,1.6339051540343335
+Six market series,Recursive,RNN,73,40,4,3.2240984517936364
+Six market series,Recursive,RNN,73,40,13,6.629115106421917
+Six market series,Recursive,RNN,74,24,1,1.5635812151357884
+Six market series,Recursive,RNN,74,24,4,3.1631098120774657
+Six market series,Recursive,RNN,74,24,13,6.048073205876184
+Six market series,Recursive,RNN,75,40,1,1.671209190645766
+Six market series,Recursive,RNN,75,40,4,3.199871130276341
+Six market series,Recursive,RNN,75,40,13,5.91698278819439
+Six market series,Recursive,LSTM,71,12,1,1.5589358002240608
+Six market series,Recursive,LSTM,71,12,4,3.0867505002796083
+Six market series,Recursive,LSTM,71,12,13,6.2105635388838
+Six market series,Recursive,LSTM,72,6,1,1.5597083972968306
+Six market series,Recursive,LSTM,72,6,4,3.18744471284367
+Six market series,Recursive,LSTM,72,6,13,6.823039089301369
+Six market series,Recursive,LSTM,73,6,1,1.5800287047537402
+Six market series,Recursive,LSTM,73,6,4,3.2834093737049033
+Six market series,Recursive,LSTM,73,6,13,7.032013227224262
+Six market series,Recursive,LSTM,74,24,1,1.579716575856412
+Six market series,Recursive,LSTM,74,24,4,3.1831297663261866
+Six market series,Recursive,LSTM,74,24,13,6.22128096576534
+Six market series,Recursive,LSTM,75,24,1,1.584259346402046
+Six market series,Recursive,LSTM,75,24,4,3.3111166541129107
+Six market series,Recursive,LSTM,75,24,13,7.321545088443732
+Seven with WTI,Direct,RNN,71,6,1,1.6458921678358605
+Seven with WTI,Direct,RNN,71,6,4,3.2370295288682294
+Seven with WTI,Direct,RNN,71,6,13,6.905555453899898
+Seven with WTI,Direct,RNN,72,6,1,1.6150944805696748
+Seven with WTI,Direct,RNN,72,6,4,3.3298710816853805
+Seven with WTI,Direct,RNN,72,6,13,6.392488726687323
+Seven with WTI,Direct,RNN,73,12,1,1.6170626516130058
+Seven with WTI,Direct,RNN,73,12,4,3.377044506710412
+Seven with WTI,Direct,RNN,73,12,13,6.70933300858085
+Seven with WTI,Direct,RNN,74,24,1,1.7284572952490502
+Seven with WTI,Direct,RNN,74,24,4,3.1553265337330365
+Seven with WTI,Direct,RNN,74,24,13,6.354348166216689
+Seven with WTI,Direct,RNN,75,6,1,1.6940241297088021
+Seven with WTI,Direct,RNN,75,6,4,3.4891975412297374
+Seven with WTI,Direct,RNN,75,6,13,6.635736133316589
+Seven with WTI,Direct,LSTM,71,6,1,1.5957331806360884
+Seven with WTI,Direct,LSTM,71,6,4,3.20938475241362
+Seven with WTI,Direct,LSTM,71,6,13,6.9179419289381725
+Seven with WTI,Direct,LSTM,72,6,1,1.5942345314047512
+Seven with WTI,Direct,LSTM,72,6,4,3.212830744639445
+Seven with WTI,Direct,LSTM,72,6,13,6.496596900852832
+Seven with WTI,Direct,LSTM,73,6,1,1.6394933598745403
+Seven with WTI,Direct,LSTM,73,6,4,3.1898254180695127
+Seven with WTI,Direct,LSTM,73,6,13,6.515424068731908
+Seven with WTI,Direct,LSTM,74,6,1,1.5905136904822923
+Seven with WTI,Direct,LSTM,74,6,4,3.258865603842602
+Seven with WTI,Direct,LSTM,74,6,13,6.406079505981813
+Seven with WTI,Direct,LSTM,75,6,1,1.552756658748197
+Seven with WTI,Direct,LSTM,75,6,4,3.2666740821371465
+Seven with WTI,Direct,LSTM,75,6,13,6.642198919364627
+Seven with WTI,Recursive,RNN,71,12,1,1.5918348806337812
+Seven with WTI,Recursive,RNN,71,12,4,3.2347507500314823
+Seven with WTI,Recursive,RNN,71,12,13,6.87937515734785
+Seven with WTI,Recursive,RNN,72,40,1,1.5901416844569596
+Seven with WTI,Recursive,RNN,72,40,4,3.086667534027845
+Seven with WTI,Recursive,RNN,72,40,13,5.7918957301553045
+Seven with WTI,Recursive,RNN,73,24,1,1.616306265397448
+Seven with WTI,Recursive,RNN,73,24,4,3.18612503757196
+Seven with WTI,Recursive,RNN,73,24,13,6.0511628387958964
+Seven with WTI,Recursive,RNN,74,40,1,1.6201600765227704
+Seven with WTI,Recursive,RNN,74,40,4,3.1900593169438043
+Seven with WTI,Recursive,RNN,74,40,13,5.882441972942733
+Seven with WTI,Recursive,RNN,75,12,1,1.597777248259849
+Seven with WTI,Recursive,RNN,75,12,4,3.1392812469399978
+Seven with WTI,Recursive,RNN,75,12,13,5.826753385965747
+Seven with WTI,Recursive,LSTM,71,40,1,1.5468405450021865
+Seven with WTI,Recursive,LSTM,71,40,4,3.152525632313252
+Seven with WTI,Recursive,LSTM,71,40,13,6.691299075197728
+Seven with WTI,Recursive,LSTM,72,6,1,1.5695359068781463
+Seven with WTI,Recursive,LSTM,72,6,4,3.2804112445718556
+Seven with WTI,Recursive,LSTM,72,6,13,7.228193572942665
+Seven with WTI,Recursive,LSTM,73,6,1,1.5733220831285013
+Seven with WTI,Recursive,LSTM,73,6,4,3.2196438170946773
+Seven with WTI,Recursive,LSTM,73,6,13,6.464908547594141
+Seven with WTI,Recursive,LSTM,74,40,1,1.5509333453141743
+Seven with WTI,Recursive,LSTM,74,40,4,3.161271027887417
+Seven with WTI,Recursive,LSTM,74,40,13,5.741235541547444
+Seven with WTI,Recursive,LSTM,75,24,1,1.5594796009102174
+Seven with WTI,Recursive,LSTM,75,24,4,3.29357528601244
+Seven with WTI,Recursive,LSTM,75,24,13,7.382555432289259
+Full with macro and BTC,Direct,RNN,71,24,1,1.8336549743633024
+Full with macro and BTC,Direct,RNN,71,24,4,3.406250100261668
+Full with macro and BTC,Direct,RNN,71,24,13,6.868600621486381
+Full with macro and BTC,Direct,RNN,72,12,1,1.6837196984083778
+Full with macro and BTC,Direct,RNN,72,12,4,3.3543455463791876
+Full with macro and BTC,Direct,RNN,72,12,13,6.987525562561593
+Full with macro and BTC,Direct,RNN,73,12,1,1.647346704421036
+Full with macro and BTC,Direct,RNN,73,12,4,3.328270534175025
+Full with macro and BTC,Direct,RNN,73,12,13,6.730092889388334
+Full with macro and BTC,Direct,RNN,74,24,1,1.6880757759143203
+Full with macro and BTC,Direct,RNN,74,24,4,3.53059837122053
+Full with macro and BTC,Direct,RNN,74,24,13,7.123793577615237
+Full with macro and BTC,Direct,RNN,75,24,1,1.7632531203393242
+Full with macro and BTC,Direct,RNN,75,24,4,3.369396853973003
+Full with macro and BTC,Direct,RNN,75,24,13,6.9669558352494905
+Full with macro and BTC,Direct,LSTM,71,6,1,1.5541655381315174
+Full with macro and BTC,Direct,LSTM,71,6,4,3.3109125847535745
+Full with macro and BTC,Direct,LSTM,71,6,13,6.59249360378513
+Full with macro and BTC,Direct,LSTM,72,6,1,1.613281545569279
+Full with macro and BTC,Direct,LSTM,72,6,4,3.392223980378286
+Full with macro and BTC,Direct,LSTM,72,6,13,6.653723946873595
+Full with macro and BTC,Direct,LSTM,73,6,1,1.5655819380004536
+Full with macro and BTC,Direct,LSTM,73,6,4,3.173879910375351
+Full with macro and BTC,Direct,LSTM,73,6,13,6.447642286272673
+Full with macro and BTC,Direct,LSTM,74,6,1,1.566323417938079
+Full with macro and BTC,Direct,LSTM,74,6,4,3.2897580369945194
+Full with macro and BTC,Direct,LSTM,74,6,13,6.910620528805125
+Full with macro and BTC,Direct,LSTM,75,6,1,1.5809545953848738
+Full with macro and BTC,Direct,LSTM,75,6,4,3.285439439109924
+Full with macro and BTC,Direct,LSTM,75,6,13,6.727812852186173
+Full with macro and BTC,Recursive,RNN,71,24,1,1.613712581940134
+Full with macro and BTC,Recursive,RNN,71,24,4,3.2003379654217996
+Full with macro and BTC,Recursive,RNN,71,24,13,5.8471742681474845
+Full with macro and BTC,Recursive,RNN,72,12,1,1.5852998847583737
+Full with macro and BTC,Recursive,RNN,72,12,4,3.200787469593374
+Full with macro and BTC,Recursive,RNN,72,12,13,6.390190808201384
+Full with macro and BTC,Recursive,RNN,73,24,1,1.5593166196761845
+Full with macro and BTC,Recursive,RNN,73,24,4,3.192564474562881
+Full with macro and BTC,Recursive,RNN,73,24,13,6.124691064801599
+Full with macro and BTC,Recursive,RNN,74,40,1,1.6508819320849861
+Full with macro and BTC,Recursive,RNN,74,40,4,3.2688159682538998
+Full with macro and BTC,Recursive,RNN,74,40,13,6.377010462179961
+Full with macro and BTC,Recursive,RNN,75,12,1,1.6222498479511571
+Full with macro and BTC,Recursive,RNN,75,12,4,3.13085485207112
+Full with macro and BTC,Recursive,RNN,75,12,13,5.93568649884797
+Full with macro and BTC,Recursive,LSTM,71,6,1,1.551374373415342
+Full with macro and BTC,Recursive,LSTM,71,6,4,3.131512553291768
+Full with macro and BTC,Recursive,LSTM,71,6,13,6.052699612632529
+Full with macro and BTC,Recursive,LSTM,72,24,1,1.5998540245496382
+Full with macro and BTC,Recursive,LSTM,72,24,4,3.186940680492833
+Full with macro and BTC,Recursive,LSTM,72,24,13,6.408140112305835
+Full with macro and BTC,Recursive,LSTM,73,6,1,1.5737872758015297
+Full with macro and BTC,Recursive,LSTM,73,6,4,3.217509999345926
+Full with macro and BTC,Recursive,LSTM,73,6,13,6.557558650686827
+Full with macro and BTC,Recursive,LSTM,74,40,1,1.5867955262730133
+Full with macro and BTC,Recursive,LSTM,74,40,4,3.1820525818788665
+Full with macro and BTC,Recursive,LSTM,74,40,13,6.341882789843924
+Full with macro and BTC,Recursive,LSTM,75,6,1,1.5616466111214686
+Full with macro and BTC,Recursive,LSTM,75,6,4,3.1546513306270914
+Full with macro and BTC,Recursive,LSTM,75,6,13,6.107130244450618

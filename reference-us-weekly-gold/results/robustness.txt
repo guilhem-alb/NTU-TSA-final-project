@@ -1,0 +1,11 @@
+GDX beta 0.3751 coint independent test period 0.3683 spread mean train/test 0.0 0.2535 spread ADF test diagnostic 0.9908
+adjust GLD train ec -0.0886 0.0136 test ec 0.0128 0.0423 MAE 2.9918 zero 1.5855
+adjust GDX train ec -0.0342 0.7197 test ec 0.0272 0.0713 MAE 4.0915 zero 3.8093
+SLV beta 0.4709 coint independent test period 0.533 spread mean train/test 0.0 0.302 spread ADF test diagnostic 0.8377
+adjust GLD train ec -0.0302 0.1826 test ec 0.0181 0.0099 MAE 1.9784 zero 1.5855
+adjust SLV train ec 0.021 0.5246 test ec 0.0437 0.0032 MAE 3.1025 zero 3.1029
+GARCH estimated [0.03253719 0.04888702 0.94174289]
+constant QLIKE 2.5101196504347505 diff CI [0. 0.]
+GARCH11 QLIKE 2.4898220848660184 diff CI [-0.0978125   0.05171984]
+EWMA0.94 QLIKE 2.507135714421323 diff CI [-0.09429395  0.08398399]
+EWMA0.85 QLIKE 2.5516229266223016 diff CI [-0.11839698  0.17708391]

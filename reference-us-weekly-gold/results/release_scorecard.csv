@@ -1,0 +1,51 @@
+panel,method,horizon_weeks,MAE_percentage_points,evaluation_n,source_file
+A: market weekly,VAR(1): six core inputs,1,1.63129411118886,365,oil_VAR_increment.csv
+A: market weekly,Zero return,1,1.5855013874333388,365,oil_VAR_increment.csv
+A: market weekly,VAR(1): core + WTI,1,1.6265888346840462,365,oil_VAR_increment.csv
+A: market weekly,VAR(1): core + Brent,1,1.6255680380413695,365,oil_VAR_increment.csv
+A: market weekly,VAR(1): core + both oils,1,1.625912081214876,365,oil_VAR_increment.csv
+B: expanded weekly,AIC VARIMA: six,1,1.6104496280779192,365,expanded_VARIMA_selected.csv
+B: expanded weekly,BIC VARIMA: six,1,1.5803807391561275,365,expanded_VARIMA_selected.csv
+B: expanded weekly,AIC VARIMA: WTI + four additions,1,9.37394938165496,365,expanded_VARIMA_selected.csv
+B: expanded weekly,BIC VARIMA: WTI + four additions,1,1.5803807391561275,365,expanded_VARIMA_selected.csv
+B: expanded weekly,AIC VARIMA: Brent + four additions,1,9.53085878421209,365,expanded_VARIMA_selected.csv
+B: expanded weekly,BIC VARIMA: Brent + four additions,1,1.5803807391561275,365,expanded_VARIMA_selected.csv
+B: expanded weekly,AIC VARIMA: both oils + four additions,1,13.965387514466872,365,expanded_VARIMA_selected.csv
+B: expanded weekly,BIC VARIMA: both oils + four additions,1,1.5803807391561275,365,expanded_VARIMA_selected.csv
+B: expanded weekly,ARX(1): market baseline,1,1.6109172328638968,365,macro_ARX_grid.csv
+B: expanded weekly,ARX(1): plus CPI,1,1.6184409578062162,365,macro_ARX_grid.csv
+B: expanded weekly,ARX(1): plus BTC,1,1.6101621000123014,365,macro_ARX_grid.csv
+B: expanded weekly,ARX(1): full extension,1,1.6462199205285386,365,macro_ARX_grid.csv
+C: multi-week common origins,Zero return,1,1.5601716109001336,353,rollout_scores.csv
+C: multi-week common origins,Fixed mean,1,1.55630289459465,353,rollout_scores.csv
+C: multi-week common origins,Expanding mean,1,1.5456809557093119,353,rollout_scores.csv
+C: multi-week common origins,Rolling mean,1,1.541817621169021,353,rollout_scores.csv
+C: multi-week common origins,Fixed full VAR(1),1,1.6227487081296712,353,rollout_scores.csv
+C: multi-week common origins,Expanding full VAR(1),1,1.590283486963283,353,rollout_scores.csv
+C: multi-week common origins,Recursive full RNN,1,1.562219603303761,353,neural_rollout_scores.csv
+C: multi-week common origins,Recursive full LSTM,1,1.5580850603027432,353,neural_rollout_scores.csv
+C: multi-week common origins,Raw ridge,1,1.5452193071374594,353,wpd_scores.csv
+C: multi-week common origins,WPD ridge,1,1.5533462050858424,353,wpd_scores.csv
+C: multi-week common origins,WPD ridge + residual ARIMA,1,1.5575584390433694,353,wpd_scores.csv
+C: multi-week common origins,Zero return,4,3.1987587401311703,353,rollout_scores.csv
+C: multi-week common origins,Fixed mean,4,3.175882383879256,353,rollout_scores.csv
+C: multi-week common origins,Expanding mean,4,3.116801442368908,353,rollout_scores.csv
+C: multi-week common origins,Rolling mean,4,3.1179743168016896,353,rollout_scores.csv
+C: multi-week common origins,Fixed full VAR(1),4,3.2076234603708715,353,rollout_scores.csv
+C: multi-week common origins,Expanding full VAR(1),4,3.1494924703326457,353,rollout_scores.csv
+C: multi-week common origins,Recursive full RNN,4,3.1140434514616087,353,neural_rollout_scores.csv
+C: multi-week common origins,Recursive full LSTM,4,3.1031673148209786,353,neural_rollout_scores.csv
+C: multi-week common origins,Raw ridge,4,3.1032215995848453,353,wpd_scores.csv
+C: multi-week common origins,WPD ridge,4,3.117217831458366,353,wpd_scores.csv
+C: multi-week common origins,WPD ridge + residual ARIMA,4,3.152729559987733,353,wpd_scores.csv
+C: multi-week common origins,Zero return,13,6.620815555483421,353,rollout_scores.csv
+C: multi-week common origins,Fixed mean,13,6.494379256156694,353,rollout_scores.csv
+C: multi-week common origins,Expanding mean,13,6.183224031137963,353,rollout_scores.csv
+C: multi-week common origins,Rolling mean,13,6.101998349928907,353,rollout_scores.csv
+C: multi-week common origins,Fixed full VAR(1),13,6.473593751795134,353,rollout_scores.csv
+C: multi-week common origins,Expanding full VAR(1),13,6.164420989653045,353,rollout_scores.csv
+C: multi-week common origins,Recursive full RNN,13,5.852058562440375,353,neural_rollout_scores.csv
+C: multi-week common origins,Recursive full LSTM,13,5.934430621986231,353,neural_rollout_scores.csv
+C: multi-week common origins,Raw ridge,13,6.369314269120527,353,wpd_scores.csv
+C: multi-week common origins,WPD ridge,13,6.168803638264035,353,wpd_scores.csv
+C: multi-week common origins,WPD ridge + residual ARIMA,13,6.480193951377971,353,wpd_scores.csv

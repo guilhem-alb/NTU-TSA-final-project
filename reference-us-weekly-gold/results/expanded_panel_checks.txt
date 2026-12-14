@@ -1,0 +1,44 @@
+Zero return MAE 1.5855013874333386
+                     block criterion  p  q   n      MAE  delta_vs_zero       lo       hi
+                       six       AIC  1  2 197  1.61045        0.02495 -0.01552  0.06780
+                       six       BIC  0  0 197  1.58038       -0.00512 -0.00803 -0.00236
+          WTI before macro       AIC  1  2 197  1.62019        0.03469 -0.00970  0.08293
+          WTI before macro       BIC  0  0 197  1.58038       -0.00512 -0.00803 -0.00236
+      WTI + four additions       AIC  1  2 197  9.37395        7.78845  6.24990  9.36623
+      WTI + four additions       BIC  0  0 197  1.58038       -0.00512 -0.00803 -0.00236
+    Brent + four additions       AIC  1  2 197  9.53086        7.94536  6.40884  9.53118
+    Brent + four additions       BIC  0  0 197  1.58038       -0.00512 -0.00803 -0.00236
+both oils + four additions       AIC  2  2 197 13.96539       12.37989 10.15003 14.75617
+both oils + four additions       BIC  0  0 197  1.58038       -0.00512 -0.00803 -0.00236
+                     block  p  q  MA_minimum_root  AR_maximum_radius  fitted_AR_radius  fitted_MA_minimum_root     MAE
+      WTI + four additions  1  2            1.001              0.999            0.9721                  1.0010  9.3739
+      WTI + four additions  1  2            1.050              0.950            0.9486                  1.0500  2.1022
+    Brent + four additions  1  2            1.001              0.999            0.9725                  1.0010  9.5309
+    Brent + four additions  1  2            1.050              0.950            0.9500                  1.0785  1.9198
+both oils + four additions  2  2            1.001              0.999            0.9722                  1.0010 13.9654
+both oils + four additions  2  2            1.050              0.950            0.9500                  1.0731  2.1949
+  a     b     era  lo_weeks  hi_weeks  usable_weeks  cells  signed_median
+GLD   BTC 2015-18         4         8           186   2130         -0.117
+GLD   BTC 2015-18         8        26           164   2600         -0.002
+GLD   BTC 2015-18        26        52            58    196         -0.658
+GLD   BTC 2019-25         4         8           341   3990         -0.003
+GLD   BTC 2019-25         8        26           319   5855          0.311
+GLD   BTC 2019-25        26        52           213   1814         -0.164
+GLD   CPI 2015-18         4         8           186   2130         -0.144
+GLD   CPI 2015-18         8        26           164   2600          0.203
+GLD   CPI 2015-18        26        52            58    196          0.451
+GLD   CPI 2019-25         4         8           341   3990         -0.085
+GLD   CPI 2019-25         8        26           319   5855          0.066
+GLD   CPI 2019-25        26        52           213   1814          0.531
+GLD Curve 2015-18         4         8           186   2130         -0.401
+GLD Curve 2015-18         8        26           164   2600         -0.381
+GLD Curve 2015-18        26        52            58    196         -0.621
+GLD Curve 2019-25         4         8           341   3990         -0.087
+GLD Curve 2019-25         8        26           319   5855         -0.079
+GLD Curve 2019-25        26        52           213   1814         -0.130
+GLD   VIX 2015-18         4         8           186   2130          0.224
+GLD   VIX 2015-18         8        26           164   2600          0.123
+GLD   VIX 2015-18        26        52            58    196          0.264
+GLD   VIX 2019-25         4         8           341   3990          0.035
+GLD   VIX 2019-25         8        26           319   5855         -0.165
+GLD   VIX 2019-25        26        52           213   1814         -0.045

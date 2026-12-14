@@ -1,0 +1,52 @@
+h                                                                1       4       13
+scheme                        model                                                
+expanding 4-week refit        ARIMA(2,1,0)                   1.5687  3.2102  6.6340
+                              Core VAR(1)                    1.5782  3.1565  6.1793
+                              Core restricted VARIMA(1,1,2)  1.5789  3.1599  6.1854
+                              Fitted historical mean         1.5457  3.1168  6.1832
+                              Macro and BTC VAR(1)           1.5903  3.1495  6.1644
+                              Oil VAR(1)                     1.5742  3.1399  6.1723
+                              Oil restricted VARIMA(0,1,2)   1.5473  3.1214  6.1686
+                              Zero return                    1.5602  3.1988  6.6208
+fixed                         ARIMA(2,1,0)                   1.5716  3.2021  6.6318
+                              Core VAR(1)                    1.5920  3.2105  6.5163
+                              Core restricted VARIMA(1,1,2)  1.5871  3.2200  6.5360
+                              Fitted historical mean         1.5563  3.1759  6.4944
+                              Macro and BTC VAR(1)           1.6227  3.2076  6.4736
+                              Oil VAR(1)                     1.5886  3.1982  6.5096
+                              Oil restricted VARIMA(0,1,2)   1.5533  3.1787  6.4840
+                              Zero return                    1.5602  3.1988  6.6208
+rolling 209-week 4-week refit ARIMA(2,1,0)                   1.5842  3.2119  6.6410
+                              Core VAR(1)                    1.6015  3.1733  6.1689
+                              Core restricted VARIMA(1,1,2)  1.6227  3.3469  6.6862
+                              Fitted historical mean         1.5418  3.1180  6.1020
+                              Macro and BTC VAR(1)           1.6300  3.1741  6.1607
+                              Oil VAR(1)                     1.6051  3.1574  6.1647
+                              Oil restricted VARIMA(0,1,2)   1.5499  3.1419  6.1644
+                              Zero return                    1.5602  3.1988  6.6208
+                       scheme  h                         model   n    MAE  delta_zero     lo0     hi0  delta_drift  lo_drift  hi_drift
+       expanding 4-week refit 13                  ARIMA(2,1,0) 353 6.6340      0.0132  0.0030  0.0241       0.4508   -0.0283    0.9333
+       expanding 4-week refit 13                   Core VAR(1) 353 6.1793     -0.4415 -0.9300  0.0468      -0.0039   -0.0379    0.0351
+       expanding 4-week refit 13 Core restricted VARIMA(1,1,2) 353 6.1854     -0.4354 -0.9248  0.0526       0.0022   -0.0379    0.0496
+       expanding 4-week refit 13        Fitted historical mean 353 6.1832     -0.4376 -0.9108  0.0347       0.0000    0.0000    0.0000
+       expanding 4-week refit 13          Macro and BTC VAR(1) 353 6.1644     -0.4564 -0.9471  0.0351      -0.0188   -0.0658    0.0271
+       expanding 4-week refit 13                    Oil VAR(1) 353 6.1723     -0.4485 -0.9387  0.0363      -0.0109   -0.0458    0.0293
+       expanding 4-week refit 13  Oil restricted VARIMA(0,1,2) 353 6.1686     -0.4523 -0.9437  0.0448      -0.0147   -0.0398    0.0128
+       expanding 4-week refit 13                   Zero return 353 6.6208      0.0000  0.0000  0.0000       0.4376   -0.0347    0.9108
+                        fixed 13                  ARIMA(2,1,0) 353 6.6318      0.0110  0.0028  0.0200       0.1374    0.0355    0.2348
+                        fixed 13                   Core VAR(1) 353 6.5163     -0.1045 -0.2153  0.0056       0.0219   -0.0357    0.0790
+                        fixed 13 Core restricted VARIMA(1,1,2) 353 6.5360     -0.0848 -0.1809  0.0127       0.0416   -0.0211    0.1035
+                        fixed 13        Fitted historical mean 353 6.4944     -0.1264 -0.2180 -0.0281       0.0000    0.0000    0.0000
+                        fixed 13          Macro and BTC VAR(1) 353 6.4736     -0.1472 -0.2741 -0.0191      -0.0208   -0.0894    0.0506
+                        fixed 13                    Oil VAR(1) 353 6.5096     -0.1112 -0.2271  0.0030       0.0152   -0.0424    0.0752
+                        fixed 13  Oil restricted VARIMA(0,1,2) 353 6.4840     -0.1368 -0.2357 -0.0265      -0.0104   -0.0326    0.0125
+                        fixed 13                   Zero return 353 6.6208      0.0000  0.0000  0.0000       0.1264    0.0281    0.2180
+rolling 209-week 4-week refit 13                  ARIMA(2,1,0) 353 6.6410      0.0202  0.0033  0.0377       0.5390   -0.1267    1.2223
+rolling 209-week 4-week refit 13                   Core VAR(1) 353 6.1689     -0.4519 -1.1458  0.2321       0.0669   -0.0804    0.2203
+rolling 209-week 4-week refit 13 Core restricted VARIMA(1,1,2) 353 6.6862      0.0654 -0.6249  0.7527       0.5842    0.0469    1.3262
+rolling 209-week 4-week refit 13        Fitted historical mean 353 6.1020     -0.5188 -1.1853  0.1386       0.0000    0.0000    0.0000
+rolling 209-week 4-week refit 13          Macro and BTC VAR(1) 353 6.1607     -0.4601 -1.1482  0.2214       0.0587   -0.0811    0.2056
+rolling 209-week 4-week refit 13                    Oil VAR(1) 353 6.1647     -0.4561 -1.1525  0.2252       0.0627   -0.0853    0.2164
+rolling 209-week 4-week refit 13  Oil restricted VARIMA(0,1,2) 353 6.1644     -0.4564 -1.1508  0.2275       0.0624   -0.0620    0.1902
+rolling 209-week 4-week refit 13                   Zero return 353 6.6208      0.0000  0.0000  0.0000       0.5188   -0.1386    1.1853
+Failed optimizer flags: 0

@@ -1,0 +1,10 @@
+Verified split, time grid, all forecast date/target matches, order grid, and relationship outputs.
+Verified neural forecast dates, denominators, targets, and spectral outputs.
+Verified wavelet summaries, nine smoothing settings, and the main band sign check.
+Verified all 28 raw pairs, seven GLD conditional comparisons, and the oil sensitivity summary.
+Verified all eight univariate series and the oil model / residual grid.
+Verified macro release dates, Bitcoin cutoffs, and common out-of-sample targets.
+Verified rollout origin dates, fit cutoffs, and cumulative targets at every horizon.
+Verified neural rollout and classical rollout share exactly the same origins and targets.
+Verified WPD targets and all residual availability cutoffs.
+Verified the expanded VARIMA dates, 66 wavelet pairs, and the grouped release scorecard.

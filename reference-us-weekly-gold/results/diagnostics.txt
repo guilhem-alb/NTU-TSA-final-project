@@ -1,0 +1,104 @@
+variable  transform deterministic   ADF_p  KPSS_p
+     GLD      level            ct 0.70283    0.01
+     GLD  log level            ct 0.66155    0.01
+     GLD     change             c 0.00000    0.10
+     GDX      level            ct 0.58165    0.01
+     GDX  log level            ct 0.62315    0.01
+     GDX     change             c 0.00000    0.10
+     SLV      level            ct 0.53774    0.01
+     SLV  log level            ct 0.46380    0.01
+     SLV     change             c 0.00000    0.10
+     DXY      level            ct 0.75372    0.01
+     DXY  log level            ct 0.76804    0.01
+     DXY     change             c 0.00000    0.10
+    TIPS      level            ct 0.22692    0.01
+    TIPS level rate            ct 0.22692    0.01
+    TIPS     change             c 0.00000    0.10
+   SP500      level            ct 0.17384    0.01
+   SP500  log level            ct 0.26473    0.01
+   SP500     change             c 0.00000    0.10
+     WTI      level            ct 0.85380    0.01
+     WTI  log level            ct 0.75070    0.01
+     WTI     change             c 0.00000    0.10
+   Brent      level            ct 0.89275    0.01
+   Brent  log level            ct 0.88079    0.01
+   Brent     change             c 0.00000    0.10
+Engle-Granger GLD/GDX or SLV (train, intercept) {'GDX': 0.0077, 'SLV': 0.2314}
+level ACF at 1,2,4,52 [0.98396032 0.9656066  0.93129165 0.30311541]
+return ACF at 1..5,52 [ 0.07309208 -0.05996168 -0.08870301  0.00851226  0.04280138 -0.01550295]
+return PACF at 1..5,52 [ 0.07309208 -0.06565489 -0.08000413  0.01751982  0.03134848  0.02289572]
+return Ljung-Box {'lb_stat': {10: 8.392349253248979, 20: 16.27783833462876, 52: 62.19943097586699}, 'lb_pvalue': {10: 0.5905708317042955, 20: 0.6992448977044852, 52: 0.1572639802322884}}
+squared returns Ljung-Box {'lb_stat': {10: 59.25210853905359, 20: 74.88108396240125}, 'lb_pvalue': {10: 5.018973746061458e-09, 20: 2.8515309524898936e-08}} ARCH(5) p 3.0905089202481567e-07
+Univariate conditional likelihood N= 310 best AIC:
+ p  q  P  Q  drift       AIC       BIC  resid_LB20_p    MAE
+ 2  0  0  0      0 1306.8790 1318.0887        0.9267 1.6131
+ 0  2  0  0      0 1307.8678 1319.0775        0.8721 1.6093
+ 2  0  0  0      1 1308.1088 1323.0551        0.9262 1.6341
+ 2  1  0  0      0 1308.3586 1323.3049        0.9275 1.6154
+ 1  2  0  0      0 1308.9591 1323.9054        0.8969 1.6147
+ 0  2  0  0      1 1309.1141 1324.0604        0.8715 1.6295
+ 2  1  0  0      1 1309.5045 1328.1873        0.9273 1.6374
+ 1  1  0  0      0 1309.9865 1321.1962        0.7510 1.6044
+best BIC:
+ p  q  P  Q  drift       AIC       BIC  resid_LB20_p    MAE
+ 0  0  0  0      0 1313.6772 1317.4137        0.3481 1.5855
+ 0  1  0  0      0 1310.1089 1317.5821        0.7054 1.6022
+ 2  0  0  0      0 1306.8790 1318.0887        0.9267 1.6131
+ 1  0  0  0      0 1311.5467 1319.0199        0.5765 1.5967
+ 0  2  0  0      0 1307.8678 1319.0775        0.8721 1.6093
+ 1  1  0  0      0 1309.9865 1321.1962        0.7510 1.6044
+ 0  0  0  0      1 1314.9651 1322.4383        0.3481 1.6039
+ 0  1  0  0      1 1311.5654 1322.7751        0.7037 1.6153
+best seasonal:
+ p  q  P  Q  drift       AIC       BIC  resid_LB20_p    MAE
+ 0  0  1  0      0 1315.5803 1323.0534        0.3112 1.5858
+ 0  0  0  1      0 1315.5831 1323.0563        0.3105 1.5858
+VAR miners selected AIC,BIC 1 0
+1 system portmanteau p 0.5585880580320206
+VAR metals selected AIC,BIC 1 0
+1 system portmanteau p 0.3003002360256427
+VAR macro selected AIC,BIC 1 0
+1 system portmanteau p 0.03167736535260298
+VAR all selected AIC,BIC 1 0
+1 system portmanteau p 0.0814223007779112
+VAR plus_wti selected AIC,BIC 0 0
+1 system portmanteau p 0.02210372580811425
+VAR plus_brent selected AIC,BIC 0 0
+1 system portmanteau p 0.0279750761874369
+VAR plus_both selected AIC,BIC 0 0
+1 system portmanteau p 0.0025715567836907746
+model  p  span variable  joint_hac_p  lag1_coef      lo     hi   BH_q
+  all  1 train      GDX       0.0107     0.1068  0.0248 0.1889 0.0536
+  all  1 train      SLV       0.2457     0.0830 -0.0571 0.2231 0.4095
+  all  1 train      DXY       0.2041     0.1492 -0.0811 0.3794 0.4095
+  all  1 train     TIPS       0.5413    -0.0079 -0.0332 0.0174 0.6766
+  all  1 train    SP500       0.9009     0.0083 -0.1223 0.1389 0.9009
+  all  1  test      GDX       0.1534     0.0728 -0.0272 0.1729 0.3836
+  all  1  test      SLV       0.3567    -0.0578 -0.1808 0.0652 0.5946
+  all  1  test      DXY       0.8611     0.0271 -0.2763 0.3305 0.9571
+  all  1  test     TIPS       0.9571     0.0005 -0.0168 0.0177 0.9571
+  all  1  test    SP500       0.0879    -0.1102 -0.2367 0.0163 0.3836
+     block  p  minAIC_lag  minBIC_lag     AIC     BIC  portmanteau_p    MAE  delta_lo  delta_hi
+    miners  1           1           0  3.4444  3.5087         0.5586 1.6061   -0.0076    0.0508
+    metals  1           1           0  4.6040  4.7324         0.3003 1.6315    0.0054    0.0880
+     macro  1           1           0  5.2059  5.3343         0.0317 1.6009   -0.0029    0.0330
+       all  1           1           0  9.4179  9.8675         0.0814 1.6313    0.0018    0.0891
+  plus_wti  1           0           0 12.1418 12.7414         0.0221 1.6266   -0.0051    0.0873
+plus_brent  1           0           0 12.0156 12.6152         0.0280 1.6256   -0.0126    0.0940
+ plus_both  1           0           0 13.3715 14.1423         0.0026 1.6259   -0.0138    0.0985
+predictor_leads_weeks      -1       0       1
+variable span                                
+Brent    test          0.0566  0.1284 -0.1018
+         train        -0.0112  0.0418 -0.0326
+DXY      test          0.0494 -0.4693  0.0820
+         train        -0.0066 -0.4986  0.0026
+GDX      test         -0.1559  0.8203 -0.0263
+         train        -0.0000  0.8012  0.1557
+SLV      test         -0.0156  0.7760 -0.1120
+         train         0.1110  0.8198  0.1140
+SP500    test          0.0067  0.2262 -0.1410
+         train         0.0464 -0.1268  0.0358
+TIPS     test         -0.0594 -0.3893  0.0335
+         train         0.0332 -0.4143 -0.0542
+WTI      test          0.0437  0.1551 -0.1421
+         train        -0.0193  0.0382 -0.0140
